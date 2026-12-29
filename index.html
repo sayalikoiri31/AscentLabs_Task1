@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FocusFlow | Study Smarter</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0d1020;
+  color: white;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #151a30;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #21194b, #10172e);
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #a78bfa;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: #c5c7d8;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 28px;
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #6d3fe0;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 34px;
+  margin-bottom: 35px;
+}
+
+.features, .pricing, .reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: #191f38;
+  padding: 30px 22px;
+  border-radius: 16px;
+  border: 1px solid #303653;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #a78bfa;
+}
+
+.card h3 {
+  color: #b69aff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #c5c7d8;
+}
+
+.price {
+  font-size: 30px;
+  margin: 15px 0;
+  color: #a78bfa;
+  font-weight: bold;
+}
+
+.highlight {
+  border: 2px solid #8b5cf6;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #151a30;
+  color: #c5c7d8;
+}
+
+@media(max-width: 750px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 14px;
+  }
+
+  .features, .pricing, .reviews {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 75px 20px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">FocusFlow ✦</div>
+  <div>
+    <a href="#features">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Study Smarter.<br><span>Not Longer.</span></h1>
+  <p>
+    Meet FocusFlow – your imaginary smart study companion
+    designed to make every study session count.
+  </p>
+  <a href="#pricing" class="btn">Get Started →</a>
+</div>
+
+<section id="features">
+  <h2 class="section-title">Why FocusFlow?</h2>
+
+  <div class="features">
+    <div class="card">
+      <h3>⏱ Smart Sessions</h3>
+      <p>Organize your study time into focused sessions
+      with planned breaks.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Goal Tracker</h3>
+      <p>Set daily learning goals and track your
+      study progress easily.</p>
+    </div>
+
+    <div class="card">
+      <h3>🔕 Distraction Control</h3>
+      <p>Keep your attention on important tasks
+      and reduce unnecessary interruptions.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">How It Works</h2>
+  <div class="features">
+    <div class="card">
+      <h3>01. Plan</h3>
+      <p>Choose what you want to study today.</p>
+    </div>
+    <div class="card">
+      <h3>02. Focus</h3>
+      <p>Start your focused learning session.</p>
+    </div>
+    <div class="card">
+      <h3>03. Grow</h3>
+      <p>Track your goals and celebrate progress.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2 class="section-title">Simple Pricing</h2>
+
+  <div class="pricing">
+    <div class="card">
+      <h3>Free</h3>
+      <div class="price">₹0</div>
+      <p>Basic study planning</p>
+    </div>
+
+    <div class="card highlight">
+      <h3>Pro</h3>
+      <div class="price">₹199</div>
+      <p>Advanced tracking and focus tools</p>
+    </div>
+
+    <div class="card">
+      <h3>Premium</h3>
+      <div class="price">₹399</div>
+      <p>All features and personal insights</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2 class="section-title">What Students Say</h2>
+
+  <div class="reviews">
+    <div class="card">
+      <p>"Finally, studying feels organized!"</p>
+      <h3>— Aditi, Student</h3>
+    </div>
+
+    <div class="card">
+      <p>"My new favourite study companion."</p>
+      <h3>— Rohan, Student</h3>
+    </div>
+
+    <div class="card">
+      <p>"Simple, useful and easy to understand."</p>
+      <h3>— Meera, Student</h3>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 FocusFlow. Made for smarter learning.</p>
+  <p>Imagine More. Focus Better.</p>
+</footer>
+
+</body>
+</html>
